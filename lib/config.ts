@@ -1,0 +1,1 @@
+export const MODO_GUERRA_START_DATE = "2026-05-02";
